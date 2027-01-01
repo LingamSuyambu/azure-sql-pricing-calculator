@@ -7,7 +7,7 @@ One static HTML page that answers two questions about a single Azure SQL databas
 - **How many active hours a day does serverless stay cheaper than provisioned General Purpose?**
 - **How do 44 regions rank by price for the same setup?**
 
-It compares General Purpose, serverless, Business Critical and Hyperscale side by side, with pay-as-you-go, 1-year and 3-year reservations, Azure Hybrid Benefit and Hyperscale replicas. No ads, no analytics scripts, no sign-up.
+It compares General Purpose, serverless, Business Critical, Hyperscale and a DTU tier side by side, each with its Dev/Test price, with pay-as-you-go, 1-year and 3-year reservations, Azure Hybrid Benefit and Hyperscale replicas. No ads, no analytics scripts, no sign-up.
 
 ## Where the prices come from
 
@@ -15,7 +15,7 @@ The [Azure Retail Prices API](https://learn.microsoft.com/rest/api/cost-manageme
 
 ## What it does not cover
 
-DTU tiers, elastic pools, savings plans, Dev/Test prices, backup storage beyond the included amount, zone redundancy, geo-replicas and negotiated discounts. Sizes are standard-series (Gen5). Check the result in the [official Azure pricing calculator](https://azure.microsoft.com/pricing/calculator/) before you commit to a budget.
+Elastic pools, savings plans, backup storage beyond the included amount, zone redundancy, geo-replicas and negotiated discounts. Sizes are standard-series (Gen5). Check the result in the [official Azure pricing calculator](https://azure.microsoft.com/pricing/calculator/) before you commit to a budget.
 
 ## Found a wrong price?
 
